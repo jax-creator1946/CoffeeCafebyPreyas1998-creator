@@ -1,0 +1,75 @@
+#btn {
+  background-color: black;
+  color: white;
+  padding: 10px 10px;
+  width: 200px;
+  position: relative;
+  height: 50px;
+  overflow: hidden;
+  cursor: pointer;
+    transition: all 0.5s ease-in-out;
+
+}
+
+#btn::after {
+  content: '';
+  position: absolute;
+background: linear-gradient(90deg,rgba(0, 0, 0, 1) 12%, rgba(255, 255, 255, 1) 50%, rgba(17, 21, 24, 1) 81%);
+
+    width: 20%;
+  height: 100%;
+  top: 0;
+  left: -30%; /* Start off-screen on the left */
+  transform: skewX(-40deg);
+  opacity: 0.5;
+  transition: left 0.5s ease-in-out;
+}
+
+#btn:hover::after {
+  left: 110%; /* Move off-screen to the right */
+}
+
+#btn::before {
+  content: '';
+  position: absolute;
+  width: 96%;
+  height: 90%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgb(255, 255, 255);
+}
+#btn:hover
+{
+    transform: scale(1.2);
+}
+
+
+
+
+/* buttom 2 style */
+#btn1 {
+  background-color: black;
+  color: white;
+  padding: 10px 10px;
+  width: 200px;
+  position: relative;
+  height: 50px;
+  cursor: pointer;
+    transition: all 0.5s ease-in-out;
+
+}
+
+#btn1::after{
+content: '';
+position: absolute;
+background-color: aqua;
+height: 100%;
+width: 100%;
+border: 5px solid red;
+top:0;
+left:0;
+transform: translate(10px,10px);
+z-index: 2;
+
+}
